@@ -26,11 +26,4 @@ Each memo assesses a requested exposure of USD 150m.
 - Analysis is at group level, not the contracting entity.
 - Some fields are missing, and figures have not been verified against the filings.
 
-## How to run
-```
-pip install numpy pandas matplotlib jupyter
-jupyter notebook Project1_credit_memos.ipynb
-```
-Place the nine input CSV files next to the notebook or in a `data/` folder. Results are written to `outputs/`.
-
 *Educational project. Not a real credit approval.*
